@@ -61,7 +61,7 @@ Fact tags: **[V]** read in the document itself on 13 November 2026 · **[E]** se
 | AACE RP 37R-06, Schedule Levels of Detail (EPC) | https://web.aacei.org/docs/default-source/toc/toc_37r-06.pdf?sfvrsn=4 | paid, free table of contents |
 | PMI, Practice Standard for Scheduling, 3rd ed. (2019) | https://www.pmi.org/standards/scheduling-third-edition | paid |
 
-- DCMA thresholds: missing logic ≤ 5% of remaining tasks; no leads; lags ≤ 5% of relationships; finish-to-start relationships ≥ 90%; hard constraints ≤ 5%; high float (> 44 working days) ≤ 5%; high duration ≤ 5% [S, the first confirmed by the GAO]. CPLI and BEI thresholds: contradictory sources (0.95 or 1.0) [NC].
+- DCMA thresholds: missing logic ≤ 5% of remaining tasks; no leads; lags ≤ 5% of relationships; finish-to-start relationships ≥ 90%; hard constraints ≤ 5%; high float (> 44 working days) ≤ 5%; high duration ≤ 5%; invalid dates: none; incomplete tasks without resources: none; missed tasks ≤ 5% [S, the first confirmed by the GAO; the last three from tool vendors' descriptions of the assessment, 17 December 2026]. CPLI and BEI thresholds: contradictory sources (0.95 or 1.0) [NC].
 - The GAO states that these thresholds are not compliance criteria but "a starting point toward an objective analysis" [E].
 - GAO-16-89G: ten best practices, tied to four characteristics of a reliable schedule — comprehensive, well-constructed, credible, controlled [V].
 - AACE 37R-06: Level 1 presents the project by its major components, Level 2 subdivides them, and **Level 3 is the first level at which a meaningful critical path network can be displayed and used to control the whole project** [V, free excerpt of the recommended practice].
