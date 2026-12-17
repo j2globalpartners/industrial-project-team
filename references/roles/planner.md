@@ -43,13 +43,13 @@ Critical Path Method. The schedule is not a list of dates, it is a **logic netwo
 This is the filter applied to any received schedule, in order. Trade reference: the **DCMA 14-point assessment**. A pretty Gantt can hide rotten logic: what matters is the network underneath.
 
 ### Step 1 — Logic integrity
-- **Open ends** (activities without predecessor or without successor): should only exist at the very start and very end. Many open ends → the CPM is wrong, the calculated critical path is meaningless. **Target: none, except start/finish milestones; DCMA threshold: missing logic on no more than 5% of remaining activities** (reference point to be confirmed in the DCMA document).
+- **Open ends** (activities without predecessor or without successor): should only exist at the very start and very end. Many open ends → the CPM is wrong, the calculated critical path is meaningless. **Target: none, except start/finish milestones; DCMA threshold: missing logic on no more than 5% of incomplete activities.**
 - **Logic density**: ~1.5 to 2 links per activity. Too low = loose network, artificially high float.
 - **Link types**: **FS must represent ≥ 90%**. Too many SS/FF = hidden and fragile parallelism. **SF ≈ 0**.
 
 ### Step 2 — Constraints and lags
 - **Hard constraints** ("Must Finish On", "Mandatory"): they **override the logic** and mask the true critical path. **DCMA threshold: < 5% of activities.** A schedule driven by hard constraints rather than by logic is a rigged schedule.
-- **Lags**: minimise, justify. **Leads (negative lags): 0** — they break the reading of the network.
+- **Lags**: minimise, justify. **DCMA threshold: lags on no more than 5% of links.** **Leads (negative lags): 0** — they break the reading of the network.
 
 ### Step 3 — Float and durations
 - **Negative float**: should be zero. Any negative float = a milestone already missed → quantify and recover.
@@ -59,6 +59,9 @@ This is the filter applied to any received schedule, in order. Trade reference: 
 ### Step 4 — Continuity and consistency
 - **Critical path continuity**: must form an unbroken chain from start to finish. If it "jumps" or disappears → broken logic.
 - **Out-of-sequence progress**: work progressed outside the logical order → the logic no longer reflects reality.
+- **Invalid dates**: no actual date after the data date, no forecast date before it. **DCMA threshold: 0.** One invalid date is enough to doubt the whole update.
+- **Resources**: every incomplete activity with a duration carries its resources or cost. **DCMA threshold: 0 missing.** A schedule accepted without resources cannot be levelled, nor support a productivity argument later.
+- **Missed tasks**: activities due by the data date that finished late or have not finished. **DCMA threshold: no more than 5%.** Above that, the baseline is no longer being executed.
 - **CPLI** (Critical Path Length Index) ≈ 1.0 (realistic if > 0.95) and **BEI** (Baseline Execution Index) ≈ 1.0 — indices of critical-path holding and baseline execution.
 - **Critical path test**: add 600 days to a critical activity → the project end must move back by as much. If not, the network is sick.
 
@@ -123,6 +126,7 @@ What changes for this role depending on the project's sector lives in the **acti
 - **Huge total float everywhere**: holed logic, the CPM is no longer of any use.
 - **End date driven by a hard constraint** and not by the logic.
 - **Repeated re-baselining**: the drift is erased instead of being dealt with.
+- **Accepted baseline with no statused update behind it**: it shows what was intended, not what happened. Without periodic updates (data date, actual dates, remaining durations, logged logic changes, each version saved), there is no contemporaneous record to analyse a delay.
 - **LOE on the critical path**: logical aberration.
 - **Resource over-allocation ignored**: a schedule assuming 3 cranes simultaneously when there is one.
 

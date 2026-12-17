@@ -2,6 +2,10 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [SemVer](https://semver.org/).
 
+## [Unreleased]
+
+- **Planner sheet, schedule health grid completed.** Three DCMA 14-point checks were missing: invalid dates (0), missing resources (0), missed tasks (no more than 5%). Lag threshold added (no more than 5% of links). The "to be confirmed" note on the missing-logic threshold is removed, the 5% figure being confirmed by the GAO page. New red flag: an accepted baseline with no statused update behind it. Thresholds recorded in `references/sources/project-controls.md` with their confirmation level (secondary sources, checked 17 December 2026).
+
 ## [1.1.0] — 2026-11-13
 
 Thirty generic roles, and documentary sources behind the sheets.
